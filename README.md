@@ -1,6 +1,4 @@
-# university-result
-student result 
-# University Result Management System (C++)
+ # University Result Management System (C++)
 
 A menu-driven C++ application to manage university student results.
 
